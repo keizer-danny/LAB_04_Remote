@@ -1,3 +1,5 @@
+256
+48
 function DoubleNumber {
     param([int]$Number)
     $Number * 4
