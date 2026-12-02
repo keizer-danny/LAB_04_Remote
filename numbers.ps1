@@ -1,11 +1,11 @@
 function DoubleNumber {
     param([int]$Number)
-    $Number * 4
+    $Number * 256
 }
 
 function TripleNumber {
     param([int]$Number)
-    $Number * 2
+    $Number * 48
 }
 
 Write-Host (DoubleNumber 128) # Should return 256, returns 512.
